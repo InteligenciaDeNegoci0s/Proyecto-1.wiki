@@ -87,3 +87,21 @@ Así, la entidad puede:
 * Reconocer las problemáticas más urgentes que perciben los ciudadanos.
 * Alinear las políticas públicas con los ODS, asegurando que las inversiones y programas tengan mayor impacto social.
 * Monitorear cambios en el tiempo, reentrenando el modelo con nuevas opiniones y ajustando las estrategias según la evolución de las necesidades locales.
+
+### Archivo de resultados de prueba
+
+Como parte de la entrega final, se generó el archivo `resultados_test.xlsx`, que contiene el conjunto de datos de prueba con una columna adicional llamada prediccion_modelo.  
+Esta columna incluye la etiqueta asignada por el modelo seleccionado como el mejor durante la fase de modelado (SVM Lineal).
+
+El propósito de este archivo es permitir el cálculo del F1-score en los datos de prueba y facilitar la comparación de resultados entre los diferentes grupos del curso.
+
+- **Archivo entregado:** resultados_test.xlsx  
+- **Columnas incluidas:**  
+  - texto_clean: opinión ciudadana preprocesada  
+  - ods: etiqueta real (cuando está disponible)  
+  - prediccion_modelo: etiqueta asignada por el modelo seleccionado
+
+### Referencia resultado
+El archivo entregado se encuentra aquí:
+[resultados_text.xlsx]()
+

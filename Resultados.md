@@ -80,7 +80,8 @@ A partir de estas palabras y patrones detectados, la organización puede orienta
 
 ## Justificación de la utilidad para la organización
 
-Este análisis es **útil para la organización** porque transforma las opiniones ciudadanas, que normalmente son difíciles de sistematizar, en **información estructurada y priorizada**. Así, la entidad puede:
+Este análisis es **útil para la organización** porque transforma las opiniones ciudadanas, que normalmente son difíciles de sistematizar, en **información estructurada y priorizada**. 
+Así, la entidad puede:
 
 * Reconocer las problemáticas más urgentes que perciben los ciudadanos.
 * Alinear las políticas públicas con los ODS, asegurando que las inversiones y programas tengan mayor impacto social.

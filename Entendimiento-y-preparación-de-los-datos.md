@@ -4,7 +4,7 @@ En esta fase realizamos el análisis inicial del conjunto de datos de opiniones 
 
 El dataset contiene 2.424 opiniones ciudadanas, con dos columnas principales:
 
-- texto: el contenido de la opinión en lenguaje natural.
+- **texto:** el contenido de la opinión en lenguaje natural.
 
 - ods: la etiqueta de clasificación (1 = Fin de la pobreza, 3 = Salud y bienestar, 4 = Educación de calidad).
 

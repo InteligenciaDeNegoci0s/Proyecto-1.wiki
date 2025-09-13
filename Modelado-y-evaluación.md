@@ -4,12 +4,15 @@ El propósito fue aplicar técnicas de aprendizaje supervisado y evaluar su dese
 ### Algoritmos utilizados
 - **Naive Bayes Multinomial**  
   Algoritmo probabilístico sencillo, basado en la frecuencia de palabras, útil como línea base para clasificación de texto.
+  **Responsable:** *Camila Fajardo*
   
 - **Regresión Logística**  
   Modelo lineal que estima la probabilidad de cada clase y permite un buen rendimiento en problemas de texto multicategoría.
+  **Responsable:** *Thomas Bonnett*
   
 - **Máquinas de Vectores de Soporte (SVM Lineal)**  
   Algoritmo robusto que busca maximizar los márgenes entre clases, ampliamente usado en tareas de clasificación de texto.
+  **Responsable:** *Camila Fajardo y Thomas Bonnett*
 
 ### Artefactos generados
 - Notebook con el proceso completo de modelado y evaluación.  
@@ -18,4 +21,4 @@ El propósito fue aplicar técnicas de aprendizaje supervisado y evaluar su dese
 
 ### Referencia al código
 El código completo de esta etapa se encuentra en el notebook:  
-[03_modelado_evaluacion.ipynb]()
+[modelado_evaluacion.ipynb]()

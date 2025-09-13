@@ -88,7 +88,7 @@ Así, la entidad puede:
 * Alinear las políticas públicas con los ODS, asegurando que las inversiones y programas tengan mayor impacto social.
 * Monitorear cambios en el tiempo, reentrenando el modelo con nuevas opiniones y ajustando las estrategias según la evolución de las necesidades locales.
 
-### Archivo de resultados de prueba
+## Archivo de resultados de prueba
 
 Como parte de la entrega final, se generó el archivo `resultados_test.xlsx`, que contiene el conjunto de datos de prueba con una columna adicional llamada prediccion_modelo.  
 Esta columna incluye la etiqueta asignada por el modelo seleccionado como el mejor durante la fase de modelado (SVM Lineal).
@@ -103,5 +103,5 @@ El propósito de este archivo es permitir el cálculo del F1-score en los datos 
 
 ### Referencia resultado
 El archivo entregado se encuentra aquí:
-[resultados_text.xlsx]()
+[resultados_text.xlsx](https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/Resultados/resultados_test.xlsx)
 

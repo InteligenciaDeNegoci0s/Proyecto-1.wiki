@@ -89,5 +89,6 @@ Estos archivos se encuentran en la carpeta de resultados del repositorio.
 
 El código detallado de esta fase se encuentra en el notebook:
 
-La carpeta resultados:
 
+La carpeta resultados:
+https://github.com/InteligenciaDeNegoci0s/Proyecto-1/tree/main/Resultados

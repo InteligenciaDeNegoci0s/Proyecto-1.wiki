@@ -6,28 +6,28 @@ El dataset contiene 2.424 opiniones ciudadanas, con dos columnas principales:
 
 - **texto:** el contenido de la opinión en lenguaje natural.
 
-- ods: la etiqueta de clasificación (1 = Fin de la pobreza, 3 = Salud y bienestar, 4 = Educación de calidad).
+- **ods:** la etiqueta de clasificación (1 = Fin de la pobreza, 3 = Salud y bienestar, 4 = Educación de calidad).
 
 ## Perfilamiento
 
-- ** Valores nulos: ** no se encontraron.
+- **Valores nulos:** no se encontraron.
 
-- ** Duplicados: ** no se detectaron registros duplicados.
+- **Duplicados:** no se detectaron registros duplicados.
 
-- ** Longitud promedio: ** los textos tienen en promedio alrededor de XX caracteres y XX palabras.
+- **Longitud promedio:** los textos tienen en promedio alrededor de XX caracteres y XX palabras.
 
-- ** Distribución de clases: **
+- **Distribución de clases:**
 
- - ** ODS 1 (Fin de la pobreza): ** 505 opiniones
+ - **ODS 1 (Fin de la pobreza):** 505 opiniones
 
- - ** ODS 3 (Salud y bienestar): ** 894 opiniones
+ - **ODS 3 (Salud y bienestar):** 894 opiniones
 
- - ** ODS 4 (Educación de calidad): ** 1.025 opiniones
+ - **ODS 4 (Educación de calidad):** 1.025 opiniones
 
 Esto evidencia un desbalance de clases, ya que ODS 4 y ODS 3 tienen más ejemplos que ODS 1.
 
 ### Ejemplo de registros
-** Texto original: ** "Aprendizaje y educación se consideran sinónimos en este grupo de trabajo."
+**Texto original:** "Aprendizaje y educación se consideran sinónimos en este grupo de trabajo."
 Etiqueta: 4
 
 ## Preparación y limpieza de los datos
@@ -49,8 +49,8 @@ Se aplicaron las siguientes transformaciones al texto:
 - Eliminación de stopwords en español.
 
 ### Ejemplo de transformación
-** Texto original: ** "Los pacientes pueden elegir a cualquier médico (salud pública). Más info: https://salud.gov"
-** Texto limpio: ** "pacientes pueden elegir cualquier medico salud publica info"
+**Texto original:** "Los pacientes pueden elegir a cualquier médico (salud pública). Más info: https://salud.gov"
+**Texto limpio:** "pacientes pueden elegir cualquier medico salud publica info"
 
 
 El resultado de este proceso se almacenó en una nueva columna llamada texto_clean.
@@ -59,11 +59,11 @@ El resultado de este proceso se almacenó en una nueva columna llamada texto_cle
 
 Para poder entrenar y evaluar el modelo, el dataset limpio se dividió en tres conjuntos de manera estratificada (manteniendo la proporción de clases):
 
-- ** Train: ** 1.696 registros
+- **Train:** 1.696 registros
 
-- ** Validación: ** 243 registros
+- **Validación:** 243 registros
 
-- ** Test: ** 485 registros
+- **Test:** 485 registros
 
 Además, el conjunto de entrenamiento fue balanceado por undersampling, de modo que cada clase quedó con la misma cantidad de ejemplos.
 

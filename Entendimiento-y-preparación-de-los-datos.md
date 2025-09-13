@@ -89,7 +89,7 @@ Estos archivos se encuentran en la carpeta de resultados del repositorio.
 
 El código detallado de esta fase se encuentra en el notebook:
 
-https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/entendimiento_preparacion.ipynb
+https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/notebooks/entendimiento_preparacion.ipynb
 
 
 La carpeta resultados:

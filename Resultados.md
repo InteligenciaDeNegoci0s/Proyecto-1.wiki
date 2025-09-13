@@ -13,18 +13,24 @@ Para cada modelo se evaluaron las siguientes métricas de calidad:
 Estas métricas permiten comparar de manera justa los modelos y determinar cuál es el más adecuado para el problema de clasificación de ODS.
 
 ### Resultados por modelo
-- **Naive Bayes Multinomial:** mostró un desempeño correcto y estable, aunque con métricas ligeramente inferiores a los otros algoritmos.  
-<img width="562" height="553" alt="Imagen1" src="https://github.com/user-attachments/assets/b98848a6-a547-4856-a585-770b6234a06e" />
- 
-- **Regresión Logística:** alcanzó valores altos en precisión, recall y F1-score, confirmando su utilidad en tareas de clasificación de texto.  
-<img width="577" height="548" alt="Imagen2" src="https://github.com/user-attachments/assets/b56c63bc-b88c-47e7-bade-1516228281c5" />
+- **Naive Bayes Multinomial:** El modelo de Naive Bayes mostró un buen desempeño general, aunque se observa un nivel más alto de errores en la 
+  clasificación de ciertas 
+  clases minoritarias. Esto puede deberse a la naturaleza probabilística del algoritmo, que tiende a simplificar las distribuciones.
+  <img width="562" height="553" alt="Imagen1" src="https://github.com/user-attachments/assets/b98848a6-a547-4856-a585-770b6234a06e" />
+  
+- **Regresión Logística:** La regresión logística logró una mejora notable en la precisión y el recall frente a Naive Bayes. El modelo clasifica 
+  de manera más equilibrada las clases y reduce significativamente los errores de clasificación. Esto la convierte en una opción sólida cuando 
+  se busca un balance entre interpretabilidad y rendimiento  
+  <img width="577" height="548" alt="Imagen2" src="https://github.com/user-attachments/assets/b56c63bc-b88c-47e7-bade-1516228281c5" />
 
-- **SVM Lineal (LinearSVC):** fue el modelo con mejor rendimiento general, superando levemente a la regresión logística en las métricas macro y weighted.  
-<img width="589" height="547" alt="Imagen3" src="https://github.com/user-attachments/assets/eca43313-379b-47c2-a012-aef185a8c212" />
+- **SVM Lineal (LinearSVC):** fEl modelo SVM lineal fue el que alcanzó los mejores resultados globales. Se observa una matriz de confusión con 
+  muy pocas clasificaciones erróneas y métricas ligeramente superiores a la regresión logística. Esto indica que el modelo logró una mejor 
+  separación de clases en el espacio de representación de datos.
+  <img width="589" height="547" alt="Imagen3" src="https://github.com/user-attachments/assets/eca43313-379b-47c2-a012-aef185a8c212" />
 
 
 ### Comparación global
-Finalmente, se construyó una tabla comparativa que permite visualizar todas las métricas en conjunto y seleccionar el modelo más adecuado.  
+Finalmente, se construyó una tabla comparativa que permite visualizar todas las métricas en conjunto y seleccionar el modelo más adecuado. En la tabla se resumen las métricas de evaluación para los tres modelos. El SVM lineal se destaca como el modelo con mayor exactitud y equilibrio en las métricas de precisión, recall y F1, seguido muy de cerca por la regresión logística. Naive Bayes, aunque con un rendimiento ligeramente menor, sigue siendo competitivo y eficiente en términos de simplicidad computacional.
 
 <img width="589" height="92" alt="Imagen4" src="https://github.com/user-attachments/assets/e19a8988-561b-46af-b88f-86ed43b99d71" />
 

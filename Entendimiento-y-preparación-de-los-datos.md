@@ -18,11 +18,11 @@ El dataset contiene 2.424 opiniones ciudadanas, con dos columnas principales:
 
 - **Distribución de clases:**
 
- - **ODS 1 (Fin de la pobreza):** 505 opiniones
+  - **ODS 1 (Fin de la pobreza):** 505 opiniones
 
- - **ODS 3 (Salud y bienestar):** 894 opiniones
+  - **ODS 3 (Salud y bienestar):** 894 opiniones
 
- - **ODS 4 (Educación de calidad):** 1.025 opiniones
+  - **ODS 4 (Educación de calidad):** 1.025 opiniones
 
 Esto evidencia un desbalance de clases, ya que ODS 4 y ODS 3 tienen más ejemplos que ODS 1.
 

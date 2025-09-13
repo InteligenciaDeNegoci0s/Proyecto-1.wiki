@@ -71,18 +71,21 @@ Además, el conjunto de entrenamiento fue balanceado por undersampling, de modo 
 
 El resultado de esta etapa es:
 
-- Un dataset limpio completo con la nueva columna texto_clean → dataset_limpio.csv
+- Un dataset limpio completo con la nueva columna texto_clean: dataset_limpio.csv
 
 - Tres particiones listas para modelar:
 
- - train_balanceado.csv
+  - train_balanceado.csv
 
- - val.csv
+  - val.csv
 
- - test.csv
+  - test.csv
 
 Estos archivos se encuentran en la carpeta de resultados del repositorio.
 
 ## Referencias al código
 
 El código detallado de esta fase se encuentra en el notebook:
+
+La carpeta resultados:
+

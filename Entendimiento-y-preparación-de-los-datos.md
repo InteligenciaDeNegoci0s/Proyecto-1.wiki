@@ -28,7 +28,8 @@ Esto evidencia un desbalance de clases, ya que ODS 4 y ODS 3 tienen más ejemplo
 
 ### Ejemplo de registros
 **Texto original:** "Aprendizaje y educación se consideran sinónimos en este grupo de trabajo."
-Etiqueta: 4
+
+**Etiqueta:** 4
 
 ## Preparación y limpieza de los datos
 
@@ -50,6 +51,7 @@ Se aplicaron las siguientes transformaciones al texto:
 
 ### Ejemplo de transformación
 **Texto original:** "Los pacientes pueden elegir a cualquier médico (salud pública). Más info: https://salud.gov"
+
 **Texto limpio:** "pacientes pueden elegir cualquier medico salud publica info"
 
 

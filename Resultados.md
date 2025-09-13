@@ -13,23 +13,40 @@ Para cada modelo se evaluaron las siguientes métricas de calidad:
 Estas métricas permiten comparar de manera justa los modelos y determinar cuál es el más adecuado para el problema de clasificación de ODS.
 
 ### Resultados por modelo
-- **Naive Bayes Multinomial:** El modelo de Naive Bayes mostró un buen desempeño general, aunque se observa un nivel más alto de errores en la 
-  clasificación de ciertas 
-  clases minoritarias. Esto puede deberse a la naturaleza probabilística del algoritmo, que tiende a simplificar las distribuciones.
+- **Naive Bayes Multinomial:**
+  En la matriz se observa que la mayoría de los valores se concentran en la diagonal principal (95, 165 y 199). Esto 
+  significa que el modelo predice correctamente la mayoría de los casos. Sin embargo, también se ve que hay varios errores fuera de la diagonal, 
+  en especial en la clase 3, donde algunos ejemplos se clasificaron como clase 1 o 4. Esto muestra que el modelo tiene más dificultad en 
+  diferenciar entre clases intermedias.
+ 
+  El modelo de Naive Bayes mostró un buen desempeño general, aunque se observa un nivel más alto de errores en la 
+  clasificación de ciertas clases minoritarias. Esto puede deberse a la naturaleza probabilística del algoritmo, que tiende a simplificar las 
+  distribuciones.
 
   <img width="562" height="553" alt="Imagen1" src="https://github.com/user-attachments/assets/b98848a6-a547-4856-a585-770b6234a06e" />
   
-- **Regresión Logística:** La regresión logística logró una mejora notable en la precisión y el recall frente a Naive Bayes. El modelo clasifica 
+- **Regresión Logística:** 
+  En la matriz del modelo Naive Bayes se observa que la mayoría de los valores se concentran en la diagonal principal (95, 165 y 199). Esto 
+  significa que el modelo predice correctamente la mayoría de los casos. Sin embargo, también se ve que hay varios errores fuera de la diagonal, 
+  en especial en la clase 3, donde algunos ejemplos se clasificaron como clase 1 o 4. Esto muestra que el modelo tiene más dificultad en 
+  diferenciar entre clases intermedias.  
+
+  La regresión logística logró una mejora notable en la precisión y el recall frente a Naive Bayes. El modelo clasifica 
   de manera más equilibrada las clases y reduce significativamente los errores de clasificación. Esto la convierte en una opción sólida cuando 
   se busca un balance entre interpretabilidad y rendimiento  
 
   <img width="577" height="548" alt="Imagen2" src="https://github.com/user-attachments/assets/b56c63bc-b88c-47e7-bade-1516228281c5" />
 
-- **SVM Lineal (LinearSVC):** fEl modelo SVM lineal fue el que alcanzó los mejores resultados globales. Se observa una matriz de confusión con 
+- **SVM Lineal (LinearSVC):** 
+  En la matriz del modelo SVM lineal se observa casi una diagonal perfecta (97, 172 y 201). Hay muy pocos errores (apenas 2 o 3 en cada clase) y 
+  la gran mayoría de ejemplos fueron clasificados correctamente. Esto refleja que el SVM es el modelo con mayor capacidad para separar las 
+  clases y cometer la menor cantidad de equivocaciones en la predicción.  
+
+  El modelo SVM lineal fue el que alcanzó los mejores resultados globales. Se observa una matriz de confusión con 
   muy pocas clasificaciones erróneas y métricas ligeramente superiores a la regresión logística. Esto indica que el modelo logró una mejor 
   separación de clases en el espacio de representación de datos.
 
- <img width="589" height="547" alt="Imagen3" src="https://github.com/user-attachments/assets/eca43313-379b-47c2-a012-aef185a8c212" />
+  <img width="589" height="547" alt="Imagen3" src="https://github.com/user-attachments/assets/eca43313-379b-47c2-a012-aef185a8c212" />
 
 
 ### Comparación global

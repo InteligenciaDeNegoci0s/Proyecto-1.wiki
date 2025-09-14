@@ -107,4 +107,4 @@ El archivo entregado se encuentra aquí:
 
 ## Video explicativo
 El video se encuentra aquí:
-[Proyecto1BI.mp4](https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/video/Proyecto1BI.mp4)
+[Proyecto1BI.mp4](https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/video)

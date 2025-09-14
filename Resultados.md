@@ -105,3 +105,6 @@ El propósito de este archivo es permitir el cálculo del F1-score en los datos 
 El archivo entregado se encuentra aquí:
 [resultados_text.xlsx](https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/Resultados/resultados_test.xlsx)
 
+## Video explicativo
+El video se encuentra aquí:
+[Proyecto1BI.mp4](https://github.com/InteligenciaDeNegoci0s/Proyecto-1/blob/main/video/Proyecto1BI.mp4)

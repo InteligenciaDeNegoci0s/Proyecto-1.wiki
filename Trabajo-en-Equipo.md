@@ -36,7 +36,7 @@
   * Redacción de títulos y descripciones claras para cada celda del notebook.
 
 
-### Thomas \[Apellido]
+### Thomas Bonnett
 
 * **Rol:** Líder de analítica y líder de negocio.
 * **Tareas realizadas:**

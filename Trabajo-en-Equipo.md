@@ -3,7 +3,7 @@
 ## Integrantes del grupo
 
 * **Camila Fajardo**
-* **Thomas \[Apellido]**
+* **Thomas Bonnett**
 
 ---
 
